@@ -1,0 +1,21 @@
+# Environment variables
+.env
+backend-lab/.env
+
+# Dependencies
+node_modules/
+backend-lab/node_modules/
+frontend-lab/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
